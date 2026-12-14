@@ -73,8 +73,8 @@ function UsesPage({data}) {
 							<div className="uses-item">
 								<div className="uses-text">
 									Editor:&nbsp;
-									<ExternalLink to="https://code.visualstudio.com/">
-										Visual Studio Code
+									<ExternalLink to="https://zed.dev/">
+										Zed
 									</ExternalLink>
 								</div>
 								<div className="uses-icons">
@@ -320,6 +320,18 @@ function UsesPage({data}) {
 						<li>
 							<div className="uses-item">
 								<div className="uses-text">PO-33 K.O!</div>
+								<div className="uses-icons">
+									<Repair />
+								</div>
+							</div>
+						</li>
+						<li>
+							<div className="uses-item">
+								<div className="uses-text">
+									<ExternalLink to="https://misery.co/syphon">
+										Sample Syphon
+									</ExternalLink>
+								</div>
 								<div className="uses-icons">
 									<Repair />
 								</div>
