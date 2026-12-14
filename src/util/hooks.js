@@ -262,8 +262,9 @@ export function useStickyState(
 	// If the value changes in a different tab, update it in this tab.
 	useEffect(() => {
 		function updateValue(e) {
+			if (e.key !== key || e.newValue === null) return;
 			const newValue = JSON.parse(e.newValue);
-			if (e.key === key && newValue.version === version) {
+			if (newValue.version === version) {
 				setInitializedValue(newValue.value);
 			}
 		}
